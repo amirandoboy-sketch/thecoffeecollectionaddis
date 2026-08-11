@@ -1,6 +1,0 @@
-{
-  "name": "The Coffee Collection",
-  "description": "Artisanal coffee menu and table reservation app for The Coffee Collection in Bole, Addis Ababa.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
